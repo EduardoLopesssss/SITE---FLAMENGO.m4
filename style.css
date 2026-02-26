@@ -1,2 +1,58 @@
+html{
+    color: black;
+}
 
+body{
+    margin: 0;
+    background-color:white
 
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    background-color:rgb(196, 13, 13);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(214, 191, 191);
+}
+
+#icon{
+    width: 115px;
+}
+
+#noticias{
+    display: flex;
+    justify-content: space-around;
+}
+
+.noticia{
+    margin: 2px;
+    text-align: center;
+    background-color: rgb(87, 12, 12);
+    color: rgb(0, 0, 0);
+    border: 5px solid rgb(0, 0, 0);
+    color: black;
+
+}
+
+.img_noticia{
+    width: 400px;
+    height: 250px;
+}
+
+p,h3{
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+footer{
+    padding: 10px;
+    text-align: center;
+
+    background-color: rgb(128, 8, 8);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
