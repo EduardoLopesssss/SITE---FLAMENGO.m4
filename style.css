@@ -1,5 +1,6 @@
 html{
     color: black;
+
 }
 
 body{
@@ -13,13 +14,15 @@ nav{
     justify-content: space-around;
     align-items: center;
 
-    background-color:rgb(196, 13, 13);
+    background-color: rgb(87, 12, 12);
+   
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: rgb(214, 191, 191);
 }
 
 #icon{
     width: 115px;
+
 }
 
 #noticias{
@@ -30,7 +33,8 @@ nav{
 .noticia{
     margin: 2px;
     text-align: center;
-    background-color: rgb(87, 12, 12);
+    
+    background-color:rgb(196, 13, 13);
     color: rgb(0, 0, 0);
     border: 5px solid rgb(0, 0, 0);
     color: black;
@@ -38,6 +42,7 @@ nav{
 }
 
 .img_noticia{
+   
     width: 400px;
     height: 250px;
 }
